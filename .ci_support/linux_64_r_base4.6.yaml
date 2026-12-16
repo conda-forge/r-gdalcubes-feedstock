@@ -31,7 +31,7 @@ pin_run_as_build:
 proj:
 - '9.9'
 r_base:
-- '4.4'
+- '4.6'
 sqlite:
 - '3'
 target_platform:
